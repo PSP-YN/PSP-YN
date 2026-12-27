@@ -60,13 +60,13 @@ Scores use a portfolio-relative 0–100 rubric: urgency/pain 20; identifiable bu
 | 46 | [smiriti](https://github.com/PSP-YN/smiriti) | 46 | Flutter document-notebook prototype; source review found local LLM/audio stubs, unavailable embedding-model download, unencrypted app-managed content and privacy/deletion gaps; crowded consumer category; no paid demand verified. |
 | 47 | [smart-beehive-moniter](https://github.com/PSP-YN/smart-beehive-moniter) | 45 | Beehive IoT monitoring stack; old initial repository and field reliability not established. |
 | 48 | [fras](https://github.com/PSP-YN/fras) | 43 | Face recognition attendance/surveillance module; biometrics privacy and consent risks are significant. |
-| 49 | [Adaptive-Intelligence-Challenge](https://github.com/PSP-YN/Adaptive-Intelligence-Challenge) | 42 | NammaDev bilingual Kannada-English debugging model; README says model is not yet trained or published. |
-| 50 | [instasense](https://github.com/PSP-YN/instasense) | 42 | Hackathon campus IoT/CV monitoring; checklist shows incomplete integrations and biometrics risk. |
-| 51 | [alarm-with-map](https://github.com/PSP-YN/alarm-with-map) | 41 | Geofence alarm consumer app; crowded space and background-location limits. |
-| 52 | [Smart-Collar-rs](https://github.com/PSP-YN/Smart-Collar-rs) | 40 | Animal collar UI; README says Firebase simulation/mock service. |
-| 53 | [ViceVerse-club-member-portal](https://github.com/PSP-YN/ViceVerse-club-member-portal) | 40 | Club member portal with read-only Supabase announcements and demo mode; potential internal tool. |
-| 54 | [LinkSentry](https://github.com/PSP-YN/LinkSentry) | 40 | Browser-only phishing-awareness demonstrator using fixed URL/message heuristics; checks only the first URL, has no live reputation or efficacy benchmark, and no test suite or paying-buyer evidence. |
-| 55 | [TaskPilot-main](https://github.com/PSP-YN/TaskPilot-main) | 39 | Broad cross-platform voice-first personal assistant, difficult scope/competition. |
+| 49 | [TaskPilot-main](https://github.com/PSP-YN/TaskPilot-main) | 43 | Voice-first task manager prototype, but web tasks are in-memory mocks, auth/API/billing/sync are demo stubs, browser speech is not guaranteed offline, and native platform code is absent. |
+| 50 | [Adaptive-Intelligence-Challenge](https://github.com/PSP-YN/Adaptive-Intelligence-Challenge) | 42 | NammaDev bilingual Kannada-English debugging model; README says model is not yet trained or published. |
+| 51 | [instasense](https://github.com/PSP-YN/instasense) | 42 | Hackathon campus IoT/CV monitoring; checklist shows incomplete integrations and biometrics risk. |
+| 52 | [alarm-with-map](https://github.com/PSP-YN/alarm-with-map) | 41 | Geofence alarm consumer app; crowded space and background-location limits. |
+| 53 | [Smart-Collar-rs](https://github.com/PSP-YN/Smart-Collar-rs) | 40 | Animal collar UI; README says Firebase simulation/mock service. |
+| 54 | [ViceVerse-club-member-portal](https://github.com/PSP-YN/ViceVerse-club-member-portal) | 40 | Club member portal with read-only Supabase announcements and demo mode; potential internal tool. |
+| 55 | [LinkSentry](https://github.com/PSP-YN/LinkSentry) | 40 | Browser-only phishing-awareness demonstrator using fixed URL/message heuristics; checks only the first URL, has no live reputation or efficacy benchmark, and no test suite or paying-buyer evidence. |
 | 56 | [artemis](https://github.com/PSP-YN/artemis) | 38 | Android UI automation; ownership delta and safe automation need verification. |
 | 57 | [create-anything](https://github.com/PSP-YN/create-anything) | 38 | Broad education platform for students/staff/admin; buyer focus and code completion unverified. |
 | 58 | [MergeMind](https://github.com/PSP-YN/MergeMind) | 37 | Multi-agent engineering workflow; README reports implementer rejected invalid diff and reviewer stage unverified. |
