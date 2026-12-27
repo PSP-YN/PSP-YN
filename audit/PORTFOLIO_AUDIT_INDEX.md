@@ -8,7 +8,7 @@
 
 - **115/116:** created a new `audit/00_EXECUTIVE_SUMMARY.md` with evidence-bounded first-pass triage and explicit outstanding work.
 - **1/116:** JanaSetu-AI direct write was rejected by default-branch protection requiring three status checks. No protection was bypassed and no Actions were enabled. The repo already has `docs/production-audit-2026-11-24.md` and `docs/security-assessment.md`, which were inspected and are relevant existing audit evidence.
-- **25/116:** detailed, repository-specific audit packs committed as PARTIAL / NOT COMPLETE (including Grantly, Smriti, Girakshar, LinkSentry and airllm-gui); selected source paths have been reviewed, but no complete 41-category audit or runtime acceptance has been performed.
+- **26/116:** detailed, repository-specific audit packs committed as PARTIAL / NOT COMPLETE (including Grantly, Smriti, Girakshar, LinkSentry, airllm-gui and TaskPilot); selected source paths have been reviewed, but no complete 41-category audit or runtime acceptance has been performed.
 
 - **1 portfolio ranking:** [PORTFOLIO_STARTUP_RANKING.md](./PORTFOLIO_STARTUP_RANKING.md) ranks the 116 repositories by relative company/revenue opportunity and identifies duplicates, upstream mirrors, validation gates and evidence gaps.
 - **0 repository test suites** were executed in this remote-only triage phase. Tests mentioned in READMEs remain unverified claims.
@@ -26,7 +26,7 @@ Remote GitHub APIs cannot reveal local uncommitted changes, ignored files, local
 |---:|---|---|
 | 1 | [`airllm-gui`](https://github.com/PSP-YN/airllm-gui/tree/main/audit) | DETAILED AUDIT PACK CREATED — PARTIAL / NOT COMPLETE |
 | 2 | [`smiriti`](https://github.com/PSP-YN/smiriti/tree/main/audit) | DETAILED AUDIT PACK CREATED — PARTIAL / NOT COMPLETE |
-| 3 | [`TaskPilot-main`](https://github.com/PSP-YN/TaskPilot-main/tree/main/audit) | SUMMARY CREATED — triage only |
+| 3 | [`TaskPilot-main`](https://github.com/PSP-YN/TaskPilot-main/tree/main/audit) | DETAILED AUDIT PACK CREATED — PARTIAL / NOT COMPLETE |
 | 4 | [`campus-intelligence-platform`](https://github.com/PSP-YN/campus-intelligence-platform/tree/main/audit) | SUMMARY CREATED — triage only |
 | 5 | [`coc-demo`](https://github.com/PSP-YN/coc-demo/tree/main/audit) | SUMMARY CREATED — triage only |
 | 6 | [`Universal-Design-Intelligence`](https://github.com/PSP-YN/Universal-Design-Intelligence/tree/main/audit) | SUMMARY CREATED — triage only |
