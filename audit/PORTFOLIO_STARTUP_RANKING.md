@@ -38,25 +38,25 @@ Scores use a portfolio-relative 0–100 rubric: urgency/pain 20; identifiable bu
 | 24 | [ChakraBindu](https://github.com/PSP-YN/ChakraBindu) | 62 | ESP32 motorcycle security/GPS/thermal safety with Supabase console and notifications; hardware safety and liability risk. |
 | 25 | [NextGen-Food](https://github.com/PSP-YN/NextGen-Food) | 61 | Offline-resilient event food entitlement scanner with duplicate prevention and Google Sheets sync; episodic demand. |
 | 26 | [FixTrack](https://github.com/PSP-YN/FixTrack) | 60 | Repair-shop ticketing prototype; README says /track currently cannot read newly created local tickets and no shared auth/backend. |
-| 27 | [smiriti](https://github.com/PSP-YN/smiriti) | 60 | Offline-first Android document notebook with local LLM/embeddings, OCR and cited Q&A; hardware and consumer monetisation risks. |
-| 28 | [CINAOS](https://github.com/PSP-YN/CINAOS) | 58 | Campus intelligence architecture documentation and monorepo; overlaps campus platform. |
-| 29 | [Girakshar](https://github.com/PSP-YN/Girakshar) | 58 | Multilingual STT/translation/TTS concept with backend and client apps; headline accuracy claims need benchmark validation. |
-| 30 | [MerchantScope-Prototype](https://github.com/PSP-YN/MerchantScope-Prototype) | 58 | Insufficient product evidence retrieved in this first pass; do not infer commercial readiness from the repository name. |
-| 31 | [Sentinel](https://github.com/PSP-YN/Sentinel) | 57 | Android privacy firewall/DNS protection; subscription idea constrained by Android VPN and platform policies. |
-| 32 | [dfrg](https://github.com/PSP-YN/dfrg) | 56 | Digital footprint risk guardian; mobile scan/insights/actions screens are explicitly placeholders. |
-| 33 | [KrishiMitraAI](https://github.com/PSP-YN/KrishiMitraAI) | 55 | Weather and crop advisory using local LLM; narrow supported crops and unvalidated farmer willingness-to-pay. |
-| 34 | [road-safety_iit-hackathon](https://github.com/PSP-YN/road-safety_iit-hackathon) | 54 | RoadSoS emergency workflow; safety-critical external integrations and outcome validation required. |
-| 35 | [CrewForge](https://github.com/PSP-YN/CrewForge) | 53 | Team formation workflow; public demo is browser-only and not connected to the Mongo backend. |
-| 36 | [JARVIS](https://github.com/PSP-YN/JARVIS) | 52 | Local-first Linux desktop assistant and permissioned automation; broad scope and high reliability bar. |
-| 37 | [project-rewind](https://github.com/PSP-YN/project-rewind) | 52 | Windows-local activity/context recall tool with SQLite/DPAPI per README; privacy trust and paid retention need validation. |
-| 38 | [CrewForge-Submission](https://github.com/PSP-YN/CrewForge-Submission) | 51 | Insufficient product evidence retrieved in this first pass; do not infer commercial readiness from the repository name. |
-| 39 | [Voxora](https://github.com/PSP-YN/Voxora) | 51 | Local English/Hindi/Kannada voice-cloning desktop app; compute, licensing and voice consent risks. |
-| 40 | [PSP-Desktop-Agent](https://github.com/PSP-YN/PSP-Desktop-Agent) | 50 | Local permissioned desktop control/MCP gateway; depends on separate Extra engine, overlaps JARVIS. |
-| 41 | [SetuRaksha](https://github.com/PSP-YN/SetuRaksha) | 49 | Digital identity risk graph concept; sensitive identity data and lawful-source controls are critical. |
-| 42 | [Sampark](https://github.com/PSP-YN/Sampark) | 48 | Local device/automation hub; README says pairing/connectivity, execution and vault are not operational. |
-| 43 | [SIH26127_CHAKRAVYUHA_TRAIL](https://github.com/PSP-YN/SIH26127_CHAKRAVYUHA_TRAIL) | 47 | Early ANPR and vehicle tracking prototype; sensitive location/plate data and lawful deployment are gating factors. |
-| 44 | [smart-collar](https://github.com/PSP-YN/smart-collar) | 47 | IoT livestock/pet location and health monitoring stack; field hardware validation unknown. |
-| 45 | [Silkgaurd](https://github.com/PSP-YN/Silkgaurd) | 46 | Sericulture IoT monitoring; old initial repository and field validation not established. |
+| 27 | [CINAOS](https://github.com/PSP-YN/CINAOS) | 58 | Campus intelligence architecture documentation and monorepo; overlaps campus platform. |
+| 28 | [Girakshar](https://github.com/PSP-YN/Girakshar) | 58 | Multilingual STT/translation/TTS concept with backend and client apps; headline accuracy claims need benchmark validation. |
+| 29 | [MerchantScope-Prototype](https://github.com/PSP-YN/MerchantScope-Prototype) | 58 | Insufficient product evidence retrieved in this first pass; do not infer commercial readiness from the repository name. |
+| 30 | [Sentinel](https://github.com/PSP-YN/Sentinel) | 57 | Android privacy firewall/DNS protection; subscription idea constrained by Android VPN and platform policies. |
+| 31 | [dfrg](https://github.com/PSP-YN/dfrg) | 56 | Digital footprint risk guardian; mobile scan/insights/actions screens are explicitly placeholders. |
+| 32 | [KrishiMitraAI](https://github.com/PSP-YN/KrishiMitraAI) | 55 | Weather and crop advisory using local LLM; narrow supported crops and unvalidated farmer willingness-to-pay. |
+| 33 | [road-safety_iit-hackathon](https://github.com/PSP-YN/road-safety_iit-hackathon) | 54 | RoadSoS emergency workflow; safety-critical external integrations and outcome validation required. |
+| 34 | [CrewForge](https://github.com/PSP-YN/CrewForge) | 53 | Team formation workflow; public demo is browser-only and not connected to the Mongo backend. |
+| 35 | [JARVIS](https://github.com/PSP-YN/JARVIS) | 52 | Local-first Linux desktop assistant and permissioned automation; broad scope and high reliability bar. |
+| 36 | [project-rewind](https://github.com/PSP-YN/project-rewind) | 52 | Windows-local activity/context recall tool with SQLite/DPAPI per README; privacy trust and paid retention need validation. |
+| 37 | [CrewForge-Submission](https://github.com/PSP-YN/CrewForge-Submission) | 51 | Insufficient product evidence retrieved in this first pass; do not infer commercial readiness from the repository name. |
+| 38 | [Voxora](https://github.com/PSP-YN/Voxora) | 51 | Local English/Hindi/Kannada voice-cloning desktop app; compute, licensing and voice consent risks. |
+| 39 | [PSP-Desktop-Agent](https://github.com/PSP-YN/PSP-Desktop-Agent) | 50 | Local permissioned desktop control/MCP gateway; depends on separate Extra engine, overlaps JARVIS. |
+| 40 | [SetuRaksha](https://github.com/PSP-YN/SetuRaksha) | 49 | Digital identity risk graph concept; sensitive identity data and lawful-source controls are critical. |
+| 41 | [Sampark](https://github.com/PSP-YN/Sampark) | 48 | Local device/automation hub; README says pairing/connectivity, execution and vault are not operational. |
+| 42 | [SIH26127_CHAKRAVYUHA_TRAIL](https://github.com/PSP-YN/SIH26127_CHAKRAVYUHA_TRAIL) | 47 | Early ANPR and vehicle tracking prototype; sensitive location/plate data and lawful deployment are gating factors. |
+| 43 | [smart-collar](https://github.com/PSP-YN/smart-collar) | 47 | IoT livestock/pet location and health monitoring stack; field hardware validation unknown. |
+| 44 | [Silkgaurd](https://github.com/PSP-YN/Silkgaurd) | 46 | Sericulture IoT monitoring; old initial repository and field validation not established. |
+| 45 | [smiriti](https://github.com/PSP-YN/smiriti) | 46 | Flutter document-notebook prototype; source review found local LLM/audio stubs, unavailable embedding-model download, unencrypted app-managed content and privacy/deletion gaps; crowded consumer category; no paid demand verified. |
 | 46 | [smart-beehive-moniter](https://github.com/PSP-YN/smart-beehive-moniter) | 45 | Beehive IoT monitoring stack; old initial repository and field reliability not established. |
 | 47 | [LinkSentry](https://github.com/PSP-YN/LinkSentry) | 44 | Client-side heuristic phishing awareness tool, not a production threat-intelligence service. |
 | 48 | [fras](https://github.com/PSP-YN/fras) | 43 | Face recognition attendance/surveillance module; biometrics privacy and consent risks are significant. |
