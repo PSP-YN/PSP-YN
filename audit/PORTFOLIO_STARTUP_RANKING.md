@@ -55,34 +55,34 @@ Scores use a portfolio-relative 0–100 rubric: urgency/pain 20; identifiable bu
 | 41 | [Sampark](https://github.com/PSP-YN/Sampark) | 48 | Local device/automation hub; README says pairing/connectivity, execution and vault are not operational. |
 | 42 | [SIH26127_CHAKRAVYUHA_TRAIL](https://github.com/PSP-YN/SIH26127_CHAKRAVYUHA_TRAIL) | 47 | Early ANPR and vehicle tracking prototype; sensitive location/plate data and lawful deployment are gating factors. |
 | 43 | [smart-collar](https://github.com/PSP-YN/smart-collar) | 47 | IoT livestock/pet location and health monitoring stack; field hardware validation unknown. |
-| 44 | [Silkgaurd](https://github.com/PSP-YN/Silkgaurd) | 46 | Sericulture IoT monitoring; old initial repository and field validation not established. |
-| 45 | [smiriti](https://github.com/PSP-YN/smiriti) | 46 | Flutter document-notebook prototype; source review found local LLM/audio stubs, unavailable embedding-model download, unencrypted app-managed content and privacy/deletion gaps; crowded consumer category; no paid demand verified. |
-| 46 | [smart-beehive-moniter](https://github.com/PSP-YN/smart-beehive-moniter) | 45 | Beehive IoT monitoring stack; old initial repository and field reliability not established. |
-| 47 | [fras](https://github.com/PSP-YN/fras) | 43 | Face recognition attendance/surveillance module; biometrics privacy and consent risks are significant. |
-| 48 | [Adaptive-Intelligence-Challenge](https://github.com/PSP-YN/Adaptive-Intelligence-Challenge) | 42 | NammaDev bilingual Kannada-English debugging model; README says model is not yet trained or published. |
-| 49 | [instasense](https://github.com/PSP-YN/instasense) | 42 | Hackathon campus IoT/CV monitoring; checklist shows incomplete integrations and biometrics risk. |
-| 50 | [alarm-with-map](https://github.com/PSP-YN/alarm-with-map) | 41 | Geofence alarm consumer app; crowded space and background-location limits. |
-| 51 | [Smart-Collar-rs](https://github.com/PSP-YN/Smart-Collar-rs) | 40 | Animal collar UI; README says Firebase simulation/mock service. |
-| 52 | [ViceVerse-club-member-portal](https://github.com/PSP-YN/ViceVerse-club-member-portal) | 40 | Club member portal with read-only Supabase announcements and demo mode; potential internal tool. |
-| 53 | [LinkSentry](https://github.com/PSP-YN/LinkSentry) | 40 | Browser-only phishing-awareness demonstrator using fixed URL/message heuristics; checks only the first URL, has no live reputation or efficacy benchmark, and no test suite or paying-buyer evidence. |
-| 54 | [TaskPilot-main](https://github.com/PSP-YN/TaskPilot-main) | 39 | Broad cross-platform voice-first personal assistant, difficult scope/competition. |
-| 55 | [artemis](https://github.com/PSP-YN/artemis) | 38 | Android UI automation; ownership delta and safe automation need verification. |
-| 56 | [create-anything](https://github.com/PSP-YN/create-anything) | 38 | Broad education platform for students/staff/admin; buyer focus and code completion unverified. |
-| 57 | [MergeMind](https://github.com/PSP-YN/MergeMind) | 37 | Multi-agent engineering workflow; README reports implementer rejected invalid diff and reviewer stage unverified. |
-| 58 | [AgentArena](https://github.com/PSP-YN/AgentArena) | 36 | AI agent benchmarking prototype; its benchmark methodology is explicitly not externally validated. |
-| 59 | [VeriFact-AI](https://github.com/PSP-YN/VeriFact-AI) | 35 | Claim-level evidence mapping; README disclaims benchmark accuracy pending independent labelled data. |
-| 60 | [antigravity_phone_chat](https://github.com/PSP-YN/antigravity_phone_chat) | 34 | Fork/extension of Antigravity Shit-Chat; mobile monitoring/remote control of local Antigravity sessions. |
-| 61 | [Skyppy-Ride-Courier-Experience](https://github.com/PSP-YN/Skyppy-Ride-Courier-Experience) | 32 | 46-screen static prototype; no bookings, GPS, payment, dispatch or backend. |
-| 62 | [Configure-2026-RouteShield](https://github.com/PSP-YN/Configure-2026-RouteShield) | 31 | Pre-event fleet UI preview only; no backend/pipeline/live stream at README checkpoint. |
-| 63 | [MealMap](https://github.com/PSP-YN/MealMap) | 30 | Local browser tool without accounts/shared data; weak recurring revenue. |
-| 64 | [OmniMesh](https://github.com/PSP-YN/OmniMesh) | 29 | Distributed compute platform; PolyForm Noncommercial licence blocks commercial use without separate permission/licence. |
-| 65 | [Entanglenet](https://github.com/PSP-YN/Entanglenet) | 27 | BB84 quantum cryptography educational simulator. |
-| 66 | [OmniMesh-Node](https://github.com/PSP-YN/OmniMesh-Node) | 27 | Worker-only distribution component; README warns published v0.1.2 uses legacy plaintext protocol. |
-| 67 | [calculator-basic](https://github.com/PSP-YN/calculator-basic) | 26 | Scientific calculator app; AI/OCR and currency features include demo modes. |
-| 68 | [SmartCollegeHelpdesk](https://github.com/PSP-YN/SmartCollegeHelpdesk) | 25 | Java Swing producer-consumer operating-systems simulation, academic scope. |
-| 69 | [hostel-room-management-system](https://github.com/PSP-YN/hostel-room-management-system) | 24 | Java browser-based hostel mini-project, local records and simple workflows. |
-| 70 | [Project-2-](https://github.com/PSP-YN/Project-2-) | 24 | Setu-Raksha mock-data UI rather than full identity engine. |
-| 71 | [airllm-gui](https://github.com/PSP-YN/airllm-gui) | 23 | GUI around AirLLM; upstream contribution and performance ownership need verification. |
+| 44 | [airllm-gui](https://github.com/PSP-YN/airllm-gui) | 47 | Low-memory local LLM engine with Python layer streaming, but desktop raw-prompt generation/resource resolution, remote-code/pickle risks, destructive shard deletion, Android GGUF/MediaPipe mismatch and unchecked downloads block release; no verified buyers. |
+| 45 | [Silkgaurd](https://github.com/PSP-YN/Silkgaurd) | 46 | Sericulture IoT monitoring; old initial repository and field validation not established. |
+| 46 | [smiriti](https://github.com/PSP-YN/smiriti) | 46 | Flutter document-notebook prototype; source review found local LLM/audio stubs, unavailable embedding-model download, unencrypted app-managed content and privacy/deletion gaps; crowded consumer category; no paid demand verified. |
+| 47 | [smart-beehive-moniter](https://github.com/PSP-YN/smart-beehive-moniter) | 45 | Beehive IoT monitoring stack; old initial repository and field reliability not established. |
+| 48 | [fras](https://github.com/PSP-YN/fras) | 43 | Face recognition attendance/surveillance module; biometrics privacy and consent risks are significant. |
+| 49 | [Adaptive-Intelligence-Challenge](https://github.com/PSP-YN/Adaptive-Intelligence-Challenge) | 42 | NammaDev bilingual Kannada-English debugging model; README says model is not yet trained or published. |
+| 50 | [instasense](https://github.com/PSP-YN/instasense) | 42 | Hackathon campus IoT/CV monitoring; checklist shows incomplete integrations and biometrics risk. |
+| 51 | [alarm-with-map](https://github.com/PSP-YN/alarm-with-map) | 41 | Geofence alarm consumer app; crowded space and background-location limits. |
+| 52 | [Smart-Collar-rs](https://github.com/PSP-YN/Smart-Collar-rs) | 40 | Animal collar UI; README says Firebase simulation/mock service. |
+| 53 | [ViceVerse-club-member-portal](https://github.com/PSP-YN/ViceVerse-club-member-portal) | 40 | Club member portal with read-only Supabase announcements and demo mode; potential internal tool. |
+| 54 | [LinkSentry](https://github.com/PSP-YN/LinkSentry) | 40 | Browser-only phishing-awareness demonstrator using fixed URL/message heuristics; checks only the first URL, has no live reputation or efficacy benchmark, and no test suite or paying-buyer evidence. |
+| 55 | [TaskPilot-main](https://github.com/PSP-YN/TaskPilot-main) | 39 | Broad cross-platform voice-first personal assistant, difficult scope/competition. |
+| 56 | [artemis](https://github.com/PSP-YN/artemis) | 38 | Android UI automation; ownership delta and safe automation need verification. |
+| 57 | [create-anything](https://github.com/PSP-YN/create-anything) | 38 | Broad education platform for students/staff/admin; buyer focus and code completion unverified. |
+| 58 | [MergeMind](https://github.com/PSP-YN/MergeMind) | 37 | Multi-agent engineering workflow; README reports implementer rejected invalid diff and reviewer stage unverified. |
+| 59 | [AgentArena](https://github.com/PSP-YN/AgentArena) | 36 | AI agent benchmarking prototype; its benchmark methodology is explicitly not externally validated. |
+| 60 | [VeriFact-AI](https://github.com/PSP-YN/VeriFact-AI) | 35 | Claim-level evidence mapping; README disclaims benchmark accuracy pending independent labelled data. |
+| 61 | [antigravity_phone_chat](https://github.com/PSP-YN/antigravity_phone_chat) | 34 | Fork/extension of Antigravity Shit-Chat; mobile monitoring/remote control of local Antigravity sessions. |
+| 62 | [Skyppy-Ride-Courier-Experience](https://github.com/PSP-YN/Skyppy-Ride-Courier-Experience) | 32 | 46-screen static prototype; no bookings, GPS, payment, dispatch or backend. |
+| 63 | [Configure-2026-RouteShield](https://github.com/PSP-YN/Configure-2026-RouteShield) | 31 | Pre-event fleet UI preview only; no backend/pipeline/live stream at README checkpoint. |
+| 64 | [MealMap](https://github.com/PSP-YN/MealMap) | 30 | Local browser tool without accounts/shared data; weak recurring revenue. |
+| 65 | [OmniMesh](https://github.com/PSP-YN/OmniMesh) | 29 | Distributed compute platform; PolyForm Noncommercial licence blocks commercial use without separate permission/licence. |
+| 66 | [Entanglenet](https://github.com/PSP-YN/Entanglenet) | 27 | BB84 quantum cryptography educational simulator. |
+| 67 | [OmniMesh-Node](https://github.com/PSP-YN/OmniMesh-Node) | 27 | Worker-only distribution component; README warns published v0.1.2 uses legacy plaintext protocol. |
+| 68 | [calculator-basic](https://github.com/PSP-YN/calculator-basic) | 26 | Scientific calculator app; AI/OCR and currency features include demo modes. |
+| 69 | [SmartCollegeHelpdesk](https://github.com/PSP-YN/SmartCollegeHelpdesk) | 25 | Java Swing producer-consumer operating-systems simulation, academic scope. |
+| 70 | [hostel-room-management-system](https://github.com/PSP-YN/hostel-room-management-system) | 24 | Java browser-based hostel mini-project, local records and simple workflows. |
+| 71 | [Project-2-](https://github.com/PSP-YN/Project-2-) | 24 | Setu-Raksha mock-data UI rather than full identity engine. |
 | 72 | [food-delivery-dispatch-simulator](https://github.com/PSP-YN/food-delivery-dispatch-simulator) | 23 | C console DSA academic simulation, not live logistics software. |
 | 73 | [SSTVEncoder2](https://github.com/PSP-YN/SSTVEncoder2) | 22 | Android SSTV image-to-audio hobby utility. |
 | 74 | [particle-motion](https://github.com/PSP-YN/particle-motion) | 21 | Gesture-controlled particle visual demo. |
