@@ -1,6 +1,6 @@
 # PSP-YN GitHub Portfolio — Company & Revenue Opportunity Ranking
 
-**Snapshot:** 26 December 2026 (Asia/Kolkata). **Inventory:** 116 unique repositories from GitHub search for user:PSP-YN (100 + 16).
+**Snapshot:** 27 December 2026 (Asia/Kolkata). **Inventory:** 116 unique repositories from GitHub search for user:PSP-YN (100 + 16).
 
 ## Important interpretation
 
@@ -22,10 +22,10 @@ Scores use a portfolio-relative 0–100 rubric: urgency/pain 20; identifiable bu
 | 8 | [Hackathon_Shortlisting_software](https://github.com/PSP-YN/Hackathon_Shortlisting_software) | 75 | Event evaluation platform with AI scoring, Supabase RLS, queue/idempotency and Sheets/Drive integrations per README. |
 | 9 | [Chakravyuha_Hackwarts](https://github.com/PSP-YN/Chakravyuha_Hackwarts) | 74 | Krishi Connect 360 multi-party farmer, buyer, machinery, transport, FPO and municipal coordination platform. |
 | 10 | [MedEasy-AI](https://github.com/PSP-YN/MedEasy-AI) | 74 | Evidence-grounded healthcare knowledge assistant; clinical validation and privacy/procurement are major blockers. |
-| 11 | [Grantly](https://github.com/PSP-YN/Grantly) | 73 | Scholarship discovery and preparation app; browser-only prototype with no auth/backend/database according to SECURITY.md. |
-| 12 | [campus-intelligence-platform](https://github.com/PSP-YN/campus-intelligence-platform) | 72 | Multi-tenant campus SaaS architecture and app monorepo; broad scope overlaps other campus repositories. |
-| 13 | [MerchantScope](https://github.com/PSP-YN/MerchantScope) | 71 | Merchant behavioural risk intelligence; prototype README identifies synthetic data and no live PayU/customer data. |
-| 14 | [JanaSetu-AI](https://github.com/PSP-YN/JanaSetu-AI) | 70 | Citizen-benefit discovery and application preparation; prior repository audit reports 0 published schemes and no general-public approval at its checkpoint. |
+| 11 | [campus-intelligence-platform](https://github.com/PSP-YN/campus-intelligence-platform) | 72 | Multi-tenant campus SaaS architecture and app monorepo; broad scope overlaps other campus repositories. |
+| 12 | [MerchantScope](https://github.com/PSP-YN/MerchantScope) | 71 | Merchant behavioural risk intelligence; prototype README identifies synthetic data and no live PayU/customer data. |
+| 13 | [JanaSetu-AI](https://github.com/PSP-YN/JanaSetu-AI) | 70 | Citizen-benefit discovery and application preparation; prior repository audit reports 0 published schemes and no general-public approval at its checkpoint. |
+| 14 | [Grantly](https://github.com/PSP-YN/Grantly) | 70 | Student-first scholarship discovery and application-preparation PWA with 90 source-linked records, conservative manual-review eligibility and 14 test files; no live source refresh or payer evidence; institution/CSR/NGO-funded distribution is the viable hypothesis. |
 | 15 | [UIPath_automate](https://github.com/PSP-YN/UIPath_automate) | 69 | Workflow review/approval workbench; deterministic analysis and human approvals; paid organisational use needs validation. |
 | 16 | [IVC-EVENTRA](https://github.com/PSP-YN/IVC-EVENTRA) | 68 | Four-role ideathon/event operations system; validate repeatable organiser demand beyond the original event. |
 | 17 | [Everkind](https://github.com/PSP-YN/Everkind) | 67 | Collaborative elder-care workspace with Supabase Auth, RLS, invitations, audit trail and reminders; sensitive-data obligations. |
