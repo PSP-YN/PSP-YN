@@ -8,7 +8,7 @@
 
 - **115/116:** created a new `audit/00_EXECUTIVE_SUMMARY.md` with evidence-bounded first-pass triage and explicit outstanding work.
 - **1/116:** JanaSetu-AI direct write was rejected by default-branch protection requiring three status checks. No protection was bypassed and no Actions were enabled. The repo already has `docs/production-audit-2026-11-24.md` and `docs/security-assessment.md`, which were inspected and are relevant existing audit evidence.
-- **21/116:** detailed, repository-specific audit packs committed as PARTIAL / NOT COMPLETE (including Smriti); selected source paths have been reviewed, but no complete 41-category audit or runtime acceptance has been performed.
+- **22/116:** detailed, repository-specific audit packs committed as PARTIAL / NOT COMPLETE (including Smriti and Girakshar); selected source paths have been reviewed, but no complete 41-category audit or runtime acceptance has been performed.
 - **1 portfolio ranking:** [PORTFOLIO_STARTUP_RANKING.md](./PORTFOLIO_STARTUP_RANKING.md) ranks the 116 repositories by relative company/revenue opportunity and identifies duplicates, upstream mirrors, validation gates and evidence gaps.
 - **0 repository test suites** were executed in this remote-only triage phase. Tests mentioned in READMEs remain unverified claims.
 - **0 application source files, production databases, deployments, releases, repository visibility settings or GitHub Actions settings** were intentionally changed.
@@ -120,7 +120,7 @@ Remote GitHub APIs cannot reveal local uncommitted changes, ignored files, local
 | 95 | [`pspyn-aws-builder-portfolio`](https://github.com/PSP-YN/pspyn-aws-builder-portfolio/tree/main/audit) | SUMMARY CREATED — triage only |
 | 96 | [`CINAOS`](https://github.com/PSP-YN/CINAOS/tree/main/audit) | SUMMARY CREATED — triage only |
 | 97 | [`Kwick`](https://github.com/PSP-YN/Kwick/tree/main/audit) | SUMMARY CREATED — triage only |
-| 98 | [`Girakshar`](https://github.com/PSP-YN/Girakshar/tree/main/audit) | SUMMARY CREATED — triage only |
+| 98 | [`Girakshar`](https://github.com/PSP-YN/Girakshar/tree/main/audit) | DETAILED AUDIT PACK CREATED — PARTIAL / NOT COMPLETE |
 | 99 | [`Grantly`](https://github.com/PSP-YN/Grantly/tree/main/audit) | SUMMARY CREATED — triage only |
 | 100 | [`LinkSentry`](https://github.com/PSP-YN/LinkSentry/tree/main/audit) | SUMMARY CREATED — triage only |
 | 101 | [`NextGen-Food`](https://github.com/PSP-YN/NextGen-Food/tree/main/audit) | SUMMARY CREATED — triage only |
