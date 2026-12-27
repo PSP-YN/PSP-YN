@@ -121,7 +121,7 @@ Remote GitHub APIs cannot reveal local uncommitted changes, ignored files, local
 | 96 | [`CINAOS`](https://github.com/PSP-YN/CINAOS/tree/main/audit) | SUMMARY CREATED — triage only |
 | 97 | [`Kwick`](https://github.com/PSP-YN/Kwick/tree/main/audit) | SUMMARY CREATED — triage only |
 | 98 | [`Girakshar`](https://github.com/PSP-YN/Girakshar/tree/main/audit) | DETAILED AUDIT PACK CREATED — PARTIAL / NOT COMPLETE |
-| 99 | [`Grantly`](https://github.com/PSP-YN/Grantly/tree/main/audit) | SUMMARY CREATED — triage only |
+| 99 | [`Grantly`](https://github.com/PSP-YN/Grantly/tree/main/audit) | DETAILED AUDIT PACK CREATED — PARTIAL / NOT COMPLETE |
 | 100 | [`LinkSentry`](https://github.com/PSP-YN/LinkSentry/tree/main/audit) | SUMMARY CREATED — triage only |
 | 101 | [`NextGen-Food`](https://github.com/PSP-YN/NextGen-Food/tree/main/audit) | SUMMARY CREATED — triage only |
 | 102 | [`JARVIS-Android`](https://github.com/PSP-YN/JARVIS-Android/tree/main/audit) | SUMMARY CREATED — triage only |
