@@ -64,70 +64,70 @@ Scores use a portfolio-relative 0–100 rubric: urgency/pain 20; identifiable bu
 | 50 | [alarm-with-map](https://github.com/PSP-YN/alarm-with-map) | 41 | Geofence alarm consumer app; crowded space and background-location limits. |
 | 51 | [Smart-Collar-rs](https://github.com/PSP-YN/Smart-Collar-rs) | 40 | Animal collar UI; README says Firebase simulation/mock service. |
 | 52 | [ViceVerse-club-member-portal](https://github.com/PSP-YN/ViceVerse-club-member-portal) | 40 | Club member portal with read-only Supabase announcements and demo mode; potential internal tool. |
-| 53 | [TaskPilot-main](https://github.com/PSP-YN/TaskPilot-main) | 39 | Broad cross-platform voice-first personal assistant, difficult scope/competition. |
-| 54 | [artemis](https://github.com/PSP-YN/artemis) | 38 | Android UI automation; ownership delta and safe automation need verification. |
-| 55 | [create-anything](https://github.com/PSP-YN/create-anything) | 38 | Broad education platform for students/staff/admin; buyer focus and code completion unverified. |
-| 56 | [MergeMind](https://github.com/PSP-YN/MergeMind) | 37 | Multi-agent engineering workflow; README reports implementer rejected invalid diff and reviewer stage unverified. |
-| 57 | [AgentArena](https://github.com/PSP-YN/AgentArena) | 36 | AI agent benchmarking prototype; its benchmark methodology is explicitly not externally validated. |
-| 58 | [VeriFact-AI](https://github.com/PSP-YN/VeriFact-AI) | 35 | Claim-level evidence mapping; README disclaims benchmark accuracy pending independent labelled data. |
-| 59 | [antigravity_phone_chat](https://github.com/PSP-YN/antigravity_phone_chat) | 34 | Fork/extension of Antigravity Shit-Chat; mobile monitoring/remote control of local Antigravity sessions. |
-| 60 | [Skyppy-Ride-Courier-Experience](https://github.com/PSP-YN/Skyppy-Ride-Courier-Experience) | 32 | 46-screen static prototype; no bookings, GPS, payment, dispatch or backend. |
-| 61 | [Configure-2026-RouteShield](https://github.com/PSP-YN/Configure-2026-RouteShield) | 31 | Pre-event fleet UI preview only; no backend/pipeline/live stream at README checkpoint. |
-| 62 | [MealMap](https://github.com/PSP-YN/MealMap) | 30 | Local browser tool without accounts/shared data; weak recurring revenue. |
-| 63 | [OmniMesh](https://github.com/PSP-YN/OmniMesh) | 29 | Distributed compute platform; PolyForm Noncommercial licence blocks commercial use without separate permission/licence. |
-| 64 | [Entanglenet](https://github.com/PSP-YN/Entanglenet) | 27 | BB84 quantum cryptography educational simulator. |
-| 65 | [OmniMesh-Node](https://github.com/PSP-YN/OmniMesh-Node) | 27 | Worker-only distribution component; README warns published v0.1.2 uses legacy plaintext protocol. |
-| 66 | [calculator-basic](https://github.com/PSP-YN/calculator-basic) | 26 | Scientific calculator app; AI/OCR and currency features include demo modes. |
-| 67 | [SmartCollegeHelpdesk](https://github.com/PSP-YN/SmartCollegeHelpdesk) | 25 | Java Swing producer-consumer operating-systems simulation, academic scope. |
-| 68 | [hostel-room-management-system](https://github.com/PSP-YN/hostel-room-management-system) | 24 | Java browser-based hostel mini-project, local records and simple workflows. |
-| 69 | [Project-2-](https://github.com/PSP-YN/Project-2-) | 24 | Setu-Raksha mock-data UI rather than full identity engine. |
-| 70 | [airllm-gui](https://github.com/PSP-YN/airllm-gui) | 23 | GUI around AirLLM; upstream contribution and performance ownership need verification. |
-| 71 | [food-delivery-dispatch-simulator](https://github.com/PSP-YN/food-delivery-dispatch-simulator) | 23 | C console DSA academic simulation, not live logistics software. |
-| 72 | [SSTVEncoder2](https://github.com/PSP-YN/SSTVEncoder2) | 22 | Android SSTV image-to-audio hobby utility. |
-| 73 | [particle-motion](https://github.com/PSP-YN/particle-motion) | 21 | Gesture-controlled particle visual demo. |
-| 74 | [coc-demo](https://github.com/PSP-YN/coc-demo) | 20 | Root README unavailable; only nested nagarik directory was visible. |
-| 75 | [hackathon-bot-cto](https://github.com/PSP-YN/hackathon-bot-cto) | 20 | Event scraper and Telegram sender; source changes/terms and scraping reliability risks. |
-| 76 | [auto-fill-text-bot](https://github.com/PSP-YN/auto-fill-text-bot) | 19 | Puppeteer form-filling script with local persistent browser session. |
-| 77 | [sih-website-status](https://github.com/PSP-YN/sih-website-status) | 18 | Single-purpose uptime and push notification monitor. |
-| 78 | [telegram-relay-bot](https://github.com/PSP-YN/telegram-relay-bot) | 17 | No README; tracked user_session.session file warrants secret/provenance review. |
-| 79 | [tg-autoforward-file](https://github.com/PSP-YN/tg-autoforward-file) | 16 | Collection of Telegram file-forwarding scripts, no README/tests evident. |
-| 80 | [pull_request_demo](https://github.com/PSP-YN/pull_request_demo) | 15 | Git/GitHub contribution teaching demo. |
-| 81 | [ethos-workshop-pspyn](https://github.com/PSP-YN/ethos-workshop-pspyn) | 14 | Default Next.js workshop starter site. |
-| 82 | [ethos-workshop-rudransh](https://github.com/PSP-YN/ethos-workshop-rudransh) | 14 | Workshop starter with README merge-conflict markers. |
-| 83 | [configure-2026-web-git-backup-20261122](https://github.com/PSP-YN/configure-2026-web-git-backup-20261122) | 13 | Next.js starter/backup copy. |
-| 84 | [sustain-iq-ivc](https://github.com/PSP-YN/sustain-iq-ivc) | 13 | Thin static event/club site. |
-| 85 | [Sustain-IQ](https://github.com/PSP-YN/Sustain-IQ) | 12 | Hackathon event website, not a reusable product. |
-| 86 | [FFcart](https://github.com/PSP-YN/FFcart) | 10 | No root README; root has multiple nested copies of app directories, current product boundary unclear. |
-| 87 | [JARVIS-Temp-Converter-Experiments](https://github.com/PSP-YN/JARVIS-Temp-Converter-Experiments) | 8 | Archived converter experiments; README records test failures and collection errors. |
-| 88 | [ai](https://github.com/PSP-YN/ai) | 0 | No product evidence retrieved in this pass. |
-| 89 | [airllm](https://github.com/PSP-YN/airllm) | 0 | README points to lyogavin/airllm upstream. |
-| 90 | [bitchat](https://github.com/PSP-YN/bitchat) | 0 | Upstream decentralised BitChat project. |
-| 91 | [bitchat-android](https://github.com/PSP-YN/bitchat-android) | 0 | Android port of original BitChat; README warns no external security review. |
-| 92 | [bus-management-sys](https://github.com/PSP-YN/bus-management-sys) | 0 | Only .gitignore returned at root. |
-| 93 | [clash-of-cortex](https://github.com/PSP-YN/clash-of-cortex) | 0 | Root only shows .gitignore and nagarik directory; README unavailable. |
-| 94 | [coc-india-civic-website](https://github.com/PSP-YN/coc-india-civic-website) | 0 | GitHub API reports empty repository. |
-| 95 | [DaemonX](https://github.com/PSP-YN/DaemonX) | 0 | Insufficient product evidence retrieved in this first pass; do not infer commercial readiness from the repository name. |
-| 96 | [Filee](https://github.com/PSP-YN/Filee) | 0 | README references KnifeLemon/Filee upstream. |
-| 97 | [food-label-analyzer](https://github.com/PSP-YN/food-label-analyzer) | 0 | README/root inaccessible in this pass; status unverified. |
-| 98 | [future-agi](https://github.com/PSP-YN/future-agi) | 0 | README describes Future AGI upstream platform. |
-| 99 | [intelligence-traffic-management-system](https://github.com/PSP-YN/intelligence-traffic-management-system) | 0 | Only .gitignore returned at root. |
-| 100 | [JARVIS-Android](https://github.com/PSP-YN/JARVIS-Android) | 0 | README/root inaccessible in this pass. |
-| 101 | [LangAssist](https://github.com/PSP-YN/LangAssist) | 0 | Insufficient product evidence retrieved in this first pass; do not infer commercial readiness from the repository name. |
-| 102 | [mysuru-tourism-enhancement](https://github.com/PSP-YN/mysuru-tourism-enhancement) | 0 | Only .gitignore returned at root. |
-| 103 | [NEXA](https://github.com/PSP-YN/NEXA) | 0 | GitHub API reports empty repository. |
-| 104 | [omega](https://github.com/PSP-YN/omega) | 0 | README and docs identify Future AGI Omega. |
-| 105 | [OmniRoute](https://github.com/PSP-YN/OmniRoute) | 0 | README credits diegosouzapw/OmniRoute upstream. |
-| 106 | [PSP-YN](https://github.com/PSP-YN/PSP-YN) | 0 | GitHub profile/portfolio repository. |
-| 107 | [pspyn-aws-builder-portfolio](https://github.com/PSP-YN/pspyn-aws-builder-portfolio) | 0 | Personal portfolio; README says Cloudflare Pages, not AWS. |
-| 108 | [resume_generator](https://github.com/PSP-YN/resume_generator) | 0 | README/root inaccessible in this pass; status unverified. |
-| 109 | [Scientific-calculator-game](https://github.com/PSP-YN/Scientific-calculator-game) | 0 | README/root inaccessible in this pass. |
-| 110 | [screenshot-ocr-save-insta](https://github.com/PSP-YN/screenshot-ocr-save-insta) | 0 | Only .gitignore returned at root. |
-| 111 | [StrikeProtocol](https://github.com/PSP-YN/StrikeProtocol) | 0 | Insufficient product evidence retrieved in this first pass; do not infer commercial readiness from the repository name. |
-| 112 | [strix](https://github.com/PSP-YN/strix) | 0 | README references usestrix/Strix product. |
-| 113 | [switch](https://github.com/PSP-YN/switch) | 0 | README identifies sandbox-quantum/Switch product. |
-| 114 | [Universal-Design-Intelligence](https://github.com/PSP-YN/Universal-Design-Intelligence) | 0 | Personal-use UI/design library rather than a standalone startup product. |
-| 115 | [xournalpp](https://github.com/PSP-YN/xournalpp) | 0 | README is Xournal++ upstream project. |
-| 116 | [LinkSentry](https://github.com/PSP-YN/LinkSentry) | 40 | Browser-only phishing-awareness demonstrator using fixed URL/message heuristics; checks only the first URL, has no live reputation or efficacy benchmark, and no test suite or paying-buyer evidence. |
+| 53 | [LinkSentry](https://github.com/PSP-YN/LinkSentry) | 40 | Browser-only phishing-awareness demonstrator using fixed URL/message heuristics; checks only the first URL, has no live reputation or efficacy benchmark, and no test suite or paying-buyer evidence. |
+| 54 | [TaskPilot-main](https://github.com/PSP-YN/TaskPilot-main) | 39 | Broad cross-platform voice-first personal assistant, difficult scope/competition. |
+| 55 | [artemis](https://github.com/PSP-YN/artemis) | 38 | Android UI automation; ownership delta and safe automation need verification. |
+| 56 | [create-anything](https://github.com/PSP-YN/create-anything) | 38 | Broad education platform for students/staff/admin; buyer focus and code completion unverified. |
+| 57 | [MergeMind](https://github.com/PSP-YN/MergeMind) | 37 | Multi-agent engineering workflow; README reports implementer rejected invalid diff and reviewer stage unverified. |
+| 58 | [AgentArena](https://github.com/PSP-YN/AgentArena) | 36 | AI agent benchmarking prototype; its benchmark methodology is explicitly not externally validated. |
+| 59 | [VeriFact-AI](https://github.com/PSP-YN/VeriFact-AI) | 35 | Claim-level evidence mapping; README disclaims benchmark accuracy pending independent labelled data. |
+| 60 | [antigravity_phone_chat](https://github.com/PSP-YN/antigravity_phone_chat) | 34 | Fork/extension of Antigravity Shit-Chat; mobile monitoring/remote control of local Antigravity sessions. |
+| 61 | [Skyppy-Ride-Courier-Experience](https://github.com/PSP-YN/Skyppy-Ride-Courier-Experience) | 32 | 46-screen static prototype; no bookings, GPS, payment, dispatch or backend. |
+| 62 | [Configure-2026-RouteShield](https://github.com/PSP-YN/Configure-2026-RouteShield) | 31 | Pre-event fleet UI preview only; no backend/pipeline/live stream at README checkpoint. |
+| 63 | [MealMap](https://github.com/PSP-YN/MealMap) | 30 | Local browser tool without accounts/shared data; weak recurring revenue. |
+| 64 | [OmniMesh](https://github.com/PSP-YN/OmniMesh) | 29 | Distributed compute platform; PolyForm Noncommercial licence blocks commercial use without separate permission/licence. |
+| 65 | [Entanglenet](https://github.com/PSP-YN/Entanglenet) | 27 | BB84 quantum cryptography educational simulator. |
+| 66 | [OmniMesh-Node](https://github.com/PSP-YN/OmniMesh-Node) | 27 | Worker-only distribution component; README warns published v0.1.2 uses legacy plaintext protocol. |
+| 67 | [calculator-basic](https://github.com/PSP-YN/calculator-basic) | 26 | Scientific calculator app; AI/OCR and currency features include demo modes. |
+| 68 | [SmartCollegeHelpdesk](https://github.com/PSP-YN/SmartCollegeHelpdesk) | 25 | Java Swing producer-consumer operating-systems simulation, academic scope. |
+| 69 | [hostel-room-management-system](https://github.com/PSP-YN/hostel-room-management-system) | 24 | Java browser-based hostel mini-project, local records and simple workflows. |
+| 70 | [Project-2-](https://github.com/PSP-YN/Project-2-) | 24 | Setu-Raksha mock-data UI rather than full identity engine. |
+| 71 | [airllm-gui](https://github.com/PSP-YN/airllm-gui) | 23 | GUI around AirLLM; upstream contribution and performance ownership need verification. |
+| 72 | [food-delivery-dispatch-simulator](https://github.com/PSP-YN/food-delivery-dispatch-simulator) | 23 | C console DSA academic simulation, not live logistics software. |
+| 73 | [SSTVEncoder2](https://github.com/PSP-YN/SSTVEncoder2) | 22 | Android SSTV image-to-audio hobby utility. |
+| 74 | [particle-motion](https://github.com/PSP-YN/particle-motion) | 21 | Gesture-controlled particle visual demo. |
+| 75 | [coc-demo](https://github.com/PSP-YN/coc-demo) | 20 | Root README unavailable; only nested nagarik directory was visible. |
+| 76 | [hackathon-bot-cto](https://github.com/PSP-YN/hackathon-bot-cto) | 20 | Event scraper and Telegram sender; source changes/terms and scraping reliability risks. |
+| 77 | [auto-fill-text-bot](https://github.com/PSP-YN/auto-fill-text-bot) | 19 | Puppeteer form-filling script with local persistent browser session. |
+| 78 | [sih-website-status](https://github.com/PSP-YN/sih-website-status) | 18 | Single-purpose uptime and push notification monitor. |
+| 79 | [telegram-relay-bot](https://github.com/PSP-YN/telegram-relay-bot) | 17 | No README; tracked user_session.session file warrants secret/provenance review. |
+| 80 | [tg-autoforward-file](https://github.com/PSP-YN/tg-autoforward-file) | 16 | Collection of Telegram file-forwarding scripts, no README/tests evident. |
+| 81 | [pull_request_demo](https://github.com/PSP-YN/pull_request_demo) | 15 | Git/GitHub contribution teaching demo. |
+| 82 | [ethos-workshop-pspyn](https://github.com/PSP-YN/ethos-workshop-pspyn) | 14 | Default Next.js workshop starter site. |
+| 83 | [ethos-workshop-rudransh](https://github.com/PSP-YN/ethos-workshop-rudransh) | 14 | Workshop starter with README merge-conflict markers. |
+| 84 | [configure-2026-web-git-backup-20261122](https://github.com/PSP-YN/configure-2026-web-git-backup-20261122) | 13 | Next.js starter/backup copy. |
+| 85 | [sustain-iq-ivc](https://github.com/PSP-YN/sustain-iq-ivc) | 13 | Thin static event/club site. |
+| 86 | [Sustain-IQ](https://github.com/PSP-YN/Sustain-IQ) | 12 | Hackathon event website, not a reusable product. |
+| 87 | [FFcart](https://github.com/PSP-YN/FFcart) | 10 | No root README; root has multiple nested copies of app directories, current product boundary unclear. |
+| 88 | [JARVIS-Temp-Converter-Experiments](https://github.com/PSP-YN/JARVIS-Temp-Converter-Experiments) | 8 | Archived converter experiments; README records test failures and collection errors. |
+| 89 | [ai](https://github.com/PSP-YN/ai) | 0 | No product evidence retrieved in this pass. |
+| 90 | [airllm](https://github.com/PSP-YN/airllm) | 0 | README points to lyogavin/airllm upstream. |
+| 91 | [bitchat](https://github.com/PSP-YN/bitchat) | 0 | Upstream decentralised BitChat project. |
+| 92 | [bitchat-android](https://github.com/PSP-YN/bitchat-android) | 0 | Android port of original BitChat; README warns no external security review. |
+| 93 | [bus-management-sys](https://github.com/PSP-YN/bus-management-sys) | 0 | Only .gitignore returned at root. |
+| 94 | [clash-of-cortex](https://github.com/PSP-YN/clash-of-cortex) | 0 | Root only shows .gitignore and nagarik directory; README unavailable. |
+| 95 | [coc-india-civic-website](https://github.com/PSP-YN/coc-india-civic-website) | 0 | GitHub API reports empty repository. |
+| 96 | [DaemonX](https://github.com/PSP-YN/DaemonX) | 0 | Insufficient product evidence retrieved in this first pass; do not infer commercial readiness from the repository name. |
+| 97 | [Filee](https://github.com/PSP-YN/Filee) | 0 | README references KnifeLemon/Filee upstream. |
+| 98 | [food-label-analyzer](https://github.com/PSP-YN/food-label-analyzer) | 0 | README/root inaccessible in this pass; status unverified. |
+| 99 | [future-agi](https://github.com/PSP-YN/future-agi) | 0 | README describes Future AGI upstream platform. |
+| 100 | [intelligence-traffic-management-system](https://github.com/PSP-YN/intelligence-traffic-management-system) | 0 | Only .gitignore returned at root. |
+| 101 | [JARVIS-Android](https://github.com/PSP-YN/JARVIS-Android) | 0 | README/root inaccessible in this pass. |
+| 102 | [LangAssist](https://github.com/PSP-YN/LangAssist) | 0 | Insufficient product evidence retrieved in this first pass; do not infer commercial readiness from the repository name. |
+| 103 | [mysuru-tourism-enhancement](https://github.com/PSP-YN/mysuru-tourism-enhancement) | 0 | Only .gitignore returned at root. |
+| 104 | [NEXA](https://github.com/PSP-YN/NEXA) | 0 | GitHub API reports empty repository. |
+| 105 | [omega](https://github.com/PSP-YN/omega) | 0 | README and docs identify Future AGI Omega. |
+| 106 | [OmniRoute](https://github.com/PSP-YN/OmniRoute) | 0 | README credits diegosouzapw/OmniRoute upstream. |
+| 107 | [PSP-YN](https://github.com/PSP-YN/PSP-YN) | 0 | GitHub profile/portfolio repository. |
+| 108 | [pspyn-aws-builder-portfolio](https://github.com/PSP-YN/pspyn-aws-builder-portfolio) | 0 | Personal portfolio; README says Cloudflare Pages, not AWS. |
+| 109 | [resume_generator](https://github.com/PSP-YN/resume_generator) | 0 | README/root inaccessible in this pass; status unverified. |
+| 110 | [Scientific-calculator-game](https://github.com/PSP-YN/Scientific-calculator-game) | 0 | README/root inaccessible in this pass. |
+| 111 | [screenshot-ocr-save-insta](https://github.com/PSP-YN/screenshot-ocr-save-insta) | 0 | Only .gitignore returned at root. |
+| 112 | [StrikeProtocol](https://github.com/PSP-YN/StrikeProtocol) | 0 | Insufficient product evidence retrieved in this first pass; do not infer commercial readiness from the repository name. |
+| 113 | [strix](https://github.com/PSP-YN/strix) | 0 | README references usestrix/Strix product. |
+| 114 | [switch](https://github.com/PSP-YN/switch) | 0 | README identifies sandbox-quantum/Switch product. |
+| 115 | [Universal-Design-Intelligence](https://github.com/PSP-YN/Universal-Design-Intelligence) | 0 | Personal-use UI/design library rather than a standalone startup product. |
+| 116 | [xournalpp](https://github.com/PSP-YN/xournalpp) | 0 | README is Xournal++ upstream project. |
 
 ## Strongest bets to validate first
 
